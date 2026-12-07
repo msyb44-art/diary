@@ -2,7 +2,7 @@
 publish: true
 title: 説明
 created: 2026-12-07
-modified: 2026-12-07T13:57:56.295Z
+modified: 2026-12-07T13:58:26.225Z
 ---
 
 
