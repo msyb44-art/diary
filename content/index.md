@@ -1,8 +1,8 @@
 ---
 publish: true
-title: 表紙
+title: 説明
 created: 2026-12-07
-modified: 2026-12-07T13:43:58.171Z
+modified: 2026-12-07T13:57:56.295Z
 ---
 
 
